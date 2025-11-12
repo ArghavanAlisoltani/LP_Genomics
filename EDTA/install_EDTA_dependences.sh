@@ -15,7 +15,7 @@ conda create -y -p /scratch/arghavan/mybin/EDTA \
   cd-hit \
   mafft \
   hmmer \
-  ncbi-blast \
+  blast \
   bedtools \
   samtools \
   parallel \
